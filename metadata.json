@@ -1,0 +1,6 @@
+{
+  "name": "Sinin Engineering Solution",
+  "description": "Official corporate website, project portfolio, document verification hub, Google Drive media browser, and customizable admin dashboard for Sinin Engineering Solution in Dhaka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
